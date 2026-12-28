@@ -10,6 +10,7 @@
 </p>
 
 <a name="about"></a>
+
 ## About Me
 
 <p>Hi, I’m Gabriel. My main focus is <strong>AI Agent Engineering</strong>. I’m interested in how an assistant turns a request into a sequence of decisions. What does it need to look up? Which tool should it call? When should it ask a follow-up question?</p>
@@ -21,6 +22,7 @@
 <p>I’ve also taught Python and robotics. On the hardware side, I use computer vision and microcontrollers to turn camera and sensor input into physical movement. My next Edge AI goal is to recognize gestures directly on an ESP32.</p>
 
 <a name="education"></a>
+
 ## Education
 
 <table><tr>
@@ -29,6 +31,7 @@
 </tr></table>
 
 <a name="projects"></a>
+
 ## Selected Projects
 
 <img src="assets/agents.svg" width="100%" alt="01 / AI Agent Engineering &amp; Computer Vision">
@@ -64,6 +67,7 @@
 <details><summary><b>Custom Arduino PCB</b></summary><p>Follow the schematic and PCB layout of an Arduino-compatible board, from the power supply and microcontroller to the USB-to-UART interface.<br><a href="https://github.com/gabriel91c/custom-arduino-pcb">View on GitHub ↗</a></p></details>
 
 <a name="stack"></a>
+
 ## Tech Stack
 
 <table>
@@ -82,6 +86,7 @@
 </table>
 
 <a name="contact"></a>
+
 ## Contact
 
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com">Gmail ↗</a> · <a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339">LinkedIn ↗</a> · <a href="https://github.com/gabriel91c">GitHub ↗</a> · <a href="#top">↑ Back to top</a>
