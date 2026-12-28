@@ -13,13 +13,13 @@
 
 ## <img src="assets/gem.svg" width="20" alt=""> About Me
 
-<img src="assets/greeting.svg" width="238" alt="Hi, I’m Gabriel.">
+<img src="assets/hello.svg" width="208" alt="Hi, I’m Gabriel.">
 
-<p><sub>I study artificial intelligence and focus on <strong>AI agent engineering</strong>. I built a <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">shopping assistant</a> that turns voice and text requests into product searches. Its FastAPI backend queries PostgreSQL and filters results by category and price. I’m interested in how agents choose a tool and check whether the results match the user’s budget.</sub></p>
+<p>I study artificial intelligence and focus on AI agent engineering. I built a <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">shopping assistant</a> that turns voice and text requests into product searches. Its FastAPI backend queries PostgreSQL and filters results by category and price. I’m interested in how agents choose a tool and check whether the results match the user’s budget.</p>
 
-<p><sub>My background is in <strong>database administration</strong>. In my <a href="https://github.com/gabriel91c/Railway-connected-to-database">railway application</a>, I used SQL joins and filters to display related MySQL records in a C# desktop interface. I have extensive experience with PostgreSQL, MySQL and SQLite, and I’ve also worked with Redis, Apache Cassandra and Elasticsearch.</sub></p>
+<p>My background is in database administration. In my <a href="https://github.com/gabriel91c/Railway-connected-to-database">railway application</a>, I used SQL joins and filters to display related MySQL records in a C# desktop interface. I have extensive experience with PostgreSQL, MySQL and SQLite, and I’ve also worked with Redis, Apache Cassandra and Elasticsearch.</p>
 
-<p><sub>I’ve taught Python and robotics, and I enjoy connecting <strong>computer vision</strong> to hardware. My <a href="https://github.com/gabriel91c/face-tracking-robot">face-tracking robot</a> uses OpenCV to locate a face and converts its position into angles for two servos. For my <a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition">ESP32 gesture recognition project</a>, I built a data collector that records motion on three axes for training a TinyML model.</sub></p>
+<p>I’ve taught Python and robotics, and I enjoy connecting computer vision to hardware. My <a href="https://github.com/gabriel91c/face-tracking-robot">face-tracking robot</a> uses OpenCV to locate a face and converts its position into angles for two servos. For my <a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition">ESP32 gesture recognition project</a>, I built a data collector that records motion on three axes for training a TinyML model.</p>
 
 <a name="education"></a>
 
