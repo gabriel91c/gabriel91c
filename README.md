@@ -13,9 +13,13 @@
 
 ## <img src="assets/gem.svg" width="20" alt=""> About Me
 
-<picture><source media="(max-width: 767px)" srcset="assets/intro-small.svg"><img src="assets/intro.svg" width="100%" alt="Hi, I’m Gabriel. I’m studying artificial intelligence and building assistants that can use tools. My shopping assistant takes a voice or text request, searches a catalog and filters products by price. I want to understand how agents choose the right tool for each request. My background is in database administration. I’ve worked extensively with PostgreSQL, MySQL and SQLite, and I’ve also used Redis, Cassandra and Elasticsearch. I’ve taught Python and robotics. My tracking robot uses OpenCV and two servos to keep a face in frame. Now I’m exploring gesture recognition on an ESP32."></picture>
+<img src="assets/greeting.svg" width="238" alt="Hi, I’m Gabriel.">
 
-<p align="center"><a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">Shopping Assistant ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c/Railway-connected-to-database">Railway Database ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c/face-tracking-robot">Face Tracking Robot ↗</a></p>
+<p><sub>I study artificial intelligence and focus on <strong>AI agent engineering</strong>. I built a <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">shopping assistant</a> that turns voice and text requests into product searches. Its FastAPI backend queries PostgreSQL and filters results by category and price. I’m interested in how agents choose a tool and check whether the results match the user’s budget.</sub></p>
+
+<p><sub>My background is in <strong>database administration</strong>. In my <a href="https://github.com/gabriel91c/Railway-connected-to-database">railway application</a>, I used SQL joins and filters to display related MySQL records in a C# desktop interface. I have extensive experience with PostgreSQL, MySQL and SQLite, and I’ve also worked with Redis, Apache Cassandra and Elasticsearch.</sub></p>
+
+<p><sub>I’ve taught Python and robotics, and I enjoy connecting <strong>computer vision</strong> to hardware. My <a href="https://github.com/gabriel91c/face-tracking-robot">face-tracking robot</a> uses OpenCV to locate a face and converts its position into angles for two servos. For my <a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition">ESP32 gesture recognition project</a>, I built a data collector that records motion on three axes for training a TinyML model.</sub></p>
 
 <a name="education"></a>
 
