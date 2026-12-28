@@ -2,11 +2,11 @@
 <img src="assets/knight.svg" width="100%" alt="Gabriel Chirinciuc — AI Agent Engineering and Edge AI &amp; Robotics Engineer">
 
 <p align="center">
-<a href="#about"><img width="19%" src="assets/about.svg" alt="About Me"></a>
-<a href="#education"><img width="19%" src="assets/education.svg" alt="Education"></a>
-<a href="#projects"><img width="19%" src="assets/projects.svg" alt="Projects"></a>
-<a href="#stack"><img width="19%" src="assets/stack.svg" alt="Tech Stack"></a>
-<a href="#contact"><img width="19%" src="assets/contact.svg" alt="Contact"></a>
+<a href="#-about-me"><img width="19%" src="assets/about.svg?v=2" alt="About Me"></a>
+<a href="#-education"><img width="19%" src="assets/education.svg?v=2" alt="Education"></a>
+<a href="#-selected-projects"><img width="19%" src="assets/projects.svg?v=2" alt="Projects"></a>
+<a href="#-tech-stack"><img width="19%" src="assets/stack.svg?v=2" alt="Tech Stack"></a>
+<a href="#-contact"><img width="19%" src="assets/contact.svg?v=2" alt="Contact"></a>
 </p>
 
 <a name="about"></a>
@@ -30,7 +30,7 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 ## <img src="assets/gem.svg" width="20" alt=""> Selected Projects
 
 
-<img width="100%" src="assets/agents.svg" alt="AI Agent Engineering &amp; Computer Vision">
+<img width="100%" src="assets/agents.svg?v=2" alt="AI Agent Engineering &amp; Computer Vision">
 
 <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender"><img width="100%" src="assets/project-1.svg" alt="Real-Time Product Assistant — Voice and text search over a product catalog · FastAPI · SQL"></a>
 <a href="https://github.com/gabriel91c/facial-recognition-system"><img width="100%" src="assets/project-2.svg" alt="Facial Recognition System — Train an LBPH recognizer on labeled face images · OpenCV"></a>
@@ -40,7 +40,7 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 <a href="https://github.com/gabriel91c/color-object-tracking"><img width="100%" src="assets/project-6.svg" alt="Color Object Tracking — Follow a moving object with an adjustable HSV filter · OpenCV"></a>
 <a href="https://github.com/gabriel91c/ai-chatbot"><img width="100%" src="assets/project-7.svg" alt="Intent Classification Chatbot — Classify short messages with Naive Bayes · scikit-learn"></a>
 
-<img width="100%" src="assets/robotics.svg" alt="Edge AI &amp; Robotics">
+<img width="100%" src="assets/robotics.svg?v=2" alt="Edge AI &amp; Robotics">
 
 <a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition"><img width="100%" src="assets/project-8.svg" alt="ESP32 Gesture Recognition · TinyML — Collect motion samples for an Edge Impulse model · MPU6050"></a>
 <a href="https://github.com/gabriel91c/face-tracking-robot"><img width="100%" src="assets/project-9.svg" alt="Face Tracking Robot — Aim a two-axis camera mount using face coordinates · Python · Arduino"></a>
@@ -65,4 +65,4 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 
 ## <img src="assets/gem.svg" width="20" alt=""> Contact
 
-<p align="center"><b><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com">Gmail ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c">GitHub ↗</a> &nbsp; · &nbsp; <a href="#top">↑ Back to top</a></b></p>
+<p align="center"><b><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com">Gmail ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c">GitHub ↗</a> &nbsp; · &nbsp; <a href="#start-of-content">↑ Back to top</a></b></p>
