@@ -65,4 +65,10 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 
 ## <img src="assets/gem.svg" width="20" alt=""> Contact
 
-<p align="center"><b><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com">Gmail ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c">GitHub ↗</a> &nbsp; · &nbsp; <a href="#start-of-content">↑ Back to top</a></b></p>
+<p align="center">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com"><picture><source media="(max-width: 767px)" srcset="assets/link-gmail-small.svg"><img width="32%" src="assets/link-gmail.svg" alt="Gmail ↗"></picture></a>
+<a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339"><picture><source media="(max-width: 767px)" srcset="assets/link-linkedin-small.svg"><img width="32%" src="assets/link-linkedin.svg" alt="LinkedIn ↗"></picture></a>
+<a href="https://github.com/gabriel91c"><picture><source media="(max-width: 767px)" srcset="assets/link-github-small.svg"><img width="32%" src="assets/link-github.svg" alt="GitHub ↗"></picture></a>
+</p>
+
+<p align="center"><a href="#start-of-content"><img width="148" src="assets/link-top.svg" alt="↑ Back to top"></a></p>
