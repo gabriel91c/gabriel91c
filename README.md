@@ -13,11 +13,9 @@
 
 ## <img src="assets/gem.svg" width="20" alt=""> About Me
 
-Hi, I’m **Gabriel**. I study artificial intelligence and build assistants that work with real data. My [shopping assistant](https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender) turns a spoken request into a catalog search and filters the results by price and category.
+<picture><source media="(max-width: 767px)" srcset="assets/intro-small.svg"><img src="assets/intro.svg" width="100%" alt="Hi, I’m Gabriel. I’m studying artificial intelligence and building assistants that can use tools. My shopping assistant takes a voice or text request, searches a catalog and filters products by price. I want to understand how agents choose the right tool for each request. My background is in database administration. I’ve worked extensively with PostgreSQL, MySQL and SQLite, and I’ve also used Redis, Cassandra and Elasticsearch. I’ve taught Python and robotics. My tracking robot uses OpenCV and two servos to keep a face in frame. Now I’m exploring gesture recognition on an ESP32."></picture>
 
-**Databases** are a big part of my work. I’ve used PostgreSQL, MySQL and SQLite extensively, alongside Redis, Cassandra and Elasticsearch. In my [railway app](https://github.com/gabriel91c/Railway-connected-to-database), I used SQL joins to bring related records into a single view.
-
-I’ve also taught Python and robotics. My current interests are **tool selection for AI agents** and **gesture recognition on microcontrollers**.
+<p align="center"><a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">Shopping Assistant ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c/Railway-connected-to-database">Railway Database ↗</a> &nbsp; · &nbsp; <a href="https://github.com/gabriel91c/face-tracking-robot">Face Tracking Robot ↗</a></p>
 
 <a name="education"></a>
 
@@ -66,9 +64,7 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 ## <img src="assets/gem.svg" width="20" alt=""> Contact
 
 <p align="center">
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com"><picture><source media="(max-width: 767px)" srcset="assets/link-gmail-small.svg"><img width="32%" src="assets/link-gmail.svg" alt="Gmail ↗"></picture></a>
-<a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339"><picture><source media="(max-width: 767px)" srcset="assets/link-linkedin-small.svg"><img width="32%" src="assets/link-linkedin.svg" alt="LinkedIn ↗"></picture></a>
-<a href="https://github.com/gabriel91c"><picture><source media="(max-width: 767px)" srcset="assets/link-github-small.svg"><img width="32%" src="assets/link-github.svg" alt="GitHub ↗"></picture></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gabriel.chirinciuc.91%40gmail.com"><picture><source media="(max-width: 767px)" srcset="assets/link-gmail-small.svg"><img width="24%" src="assets/link-gmail.svg" alt="Gmail ↗"></picture></a> &nbsp; <a href="https://www.linkedin.com/in/gabriel-chirinciuc-aab590339"><picture><source media="(max-width: 767px)" srcset="assets/link-linkedin-small.svg"><img width="24%" src="assets/link-linkedin.svg" alt="LinkedIn ↗"></picture></a> &nbsp; <a href="https://github.com/gabriel91c"><picture><source media="(max-width: 767px)" srcset="assets/link-github-small.svg"><img width="24%" src="assets/link-github.svg" alt="GitHub ↗"></picture></a>
 </p>
 
-<p align="center"><a href="#start-of-content"><img width="148" src="assets/link-top.svg" alt="↑ Back to top"></a></p>
+<p align="center"><a href="#start-of-content"><img width="126" src="assets/link-top.svg" alt="↑ Back to top"></a></p>
