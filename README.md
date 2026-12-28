@@ -30,25 +30,25 @@ I’ve also taught Python and robotics. My current interests are **tool selectio
 ## <img src="assets/gem.svg" width="20" alt=""> Selected Projects
 
 
-<img width="100%" src="assets/agents-v2.svg" alt="AI Agent Engineering &amp; Computer Vision">
+<picture><source media="(max-width: 767px)" srcset="assets/selected/agents-v2-small.svg"><img width="100%" src="assets/selected/agents-v2.svg" alt="AI Agent Engineering &amp; Computer Vision"></picture>
 
-<a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender"><img width="100%" src="assets/project-1.svg" alt="Real-Time Product Assistant — Voice and text search over a product catalog · FastAPI · SQL"></a>
-<a href="https://github.com/gabriel91c/facial-recognition-system"><img width="100%" src="assets/project-2.svg" alt="Facial Recognition System — Train an LBPH recognizer on labeled face images · OpenCV"></a>
-<img width="100%" src="assets/project-3.svg" alt="YOLO11n Object Detection — Detect objects in video with pretrained weights · Local prototype">
-<a href="https://github.com/gabriel91c/ai-virtual-paint"><img width="100%" src="assets/project-4.svg" alt="AI Virtual Paint — Draw in the air with a webcam and a fingertip · MediaPipe"></a>
-<a href="https://github.com/gabriel91c/distance-estimation"><img width="100%" src="assets/project-5.svg" alt="Monocular Distance Estimation — Estimate depth from a calibrated marker · ArUco"></a>
-<a href="https://github.com/gabriel91c/color-object-tracking"><img width="100%" src="assets/project-6.svg" alt="Color Object Tracking — Follow a moving object with an adjustable HSV filter · OpenCV"></a>
-<a href="https://github.com/gabriel91c/ai-chatbot"><img width="100%" src="assets/project-7.svg" alt="Intent Classification Chatbot — Classify short messages with Naive Bayes · scikit-learn"></a>
+<a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-1-small.svg"><img width="100%" src="assets/selected/project-1.svg" alt="Real-Time Product Assistant — Voice and text search over a product catalog · FastAPI · SQL"></picture></a>
+<a href="https://github.com/gabriel91c/facial-recognition-system"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-2-small.svg"><img width="100%" src="assets/selected/project-2.svg" alt="Facial Recognition System — Train an LBPH recognizer on labeled face images · OpenCV"></picture></a>
+<picture><source media="(max-width: 767px)" srcset="assets/selected/project-3-small.svg"><img width="100%" src="assets/selected/project-3.svg" alt="YOLO11n Object Detection — Detect objects in video with pretrained weights · Local prototype"></picture>
+<a href="https://github.com/gabriel91c/ai-virtual-paint"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-4-small.svg"><img width="100%" src="assets/selected/project-4.svg" alt="AI Virtual Paint — Draw in the air with a webcam and a fingertip · MediaPipe"></picture></a>
+<a href="https://github.com/gabriel91c/distance-estimation"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-5-small.svg"><img width="100%" src="assets/selected/project-5.svg" alt="Monocular Distance Estimation — Estimate depth from a calibrated marker · ArUco"></picture></a>
+<a href="https://github.com/gabriel91c/color-object-tracking"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-6-small.svg"><img width="100%" src="assets/selected/project-6.svg" alt="Color Object Tracking — Follow a moving object with an adjustable HSV filter · OpenCV"></picture></a>
+<a href="https://github.com/gabriel91c/ai-chatbot"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-7-small.svg"><img width="100%" src="assets/selected/project-7.svg" alt="Intent Classification Chatbot — Classify short messages with Naive Bayes · scikit-learn"></picture></a>
 
-<img width="100%" src="assets/robotics-v2.svg" alt="Edge AI &amp; Robotics">
+<picture><source media="(max-width: 767px)" srcset="assets/selected/robotics-v2-small.svg"><img width="100%" src="assets/selected/robotics-v2.svg" alt="Edge AI &amp; Robotics"></picture>
 
-<a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition"><img width="100%" src="assets/project-8.svg" alt="ESP32 Gesture Recognition · TinyML — Collect motion samples for an Edge Impulse model · MPU6050"></a>
-<a href="https://github.com/gabriel91c/face-tracking-robot"><img width="100%" src="assets/project-9.svg" alt="Face Tracking Robot — Aim a two-axis camera mount using face coordinates · Python · Arduino"></a>
-<a href="https://github.com/gabriel91c/arduino-radar"><img width="100%" src="assets/project-10.svg" alt="Arduino Radar — Map obstacles with a rotating ultrasonic sensor · Processing"></a>
-<a href="https://github.com/gabriel91c/esp32-smart-home-security"><img width="100%" src="assets/project-11.svg" alt="ESP32 Smart Home Security — Send motion alerts and arm an alarm remotely · Blynk"></a>
-<a href="https://github.com/gabriel91c/bluetooth-vision-traffic-light"><img width="100%" src="assets/project-12.svg" alt="Bluetooth Vision Traffic Light — Switch a miniature traffic light on face detection · Bluetooth"></a>
-<a href="https://github.com/gabriel91c/avr-register-programming"><img width="100%" src="assets/project-13.svg" alt="AVR Register Programming — Control ATmega328P pins through hardware registers · C++"></a>
-<a href="https://github.com/gabriel91c/custom-arduino-pcb"><img width="100%" src="assets/project-14.svg" alt="Custom Arduino PCB — Explore the schematic and board layout · USB–UART"></a>
+<a href="https://github.com/gabriel91c/esp32-ai-gesture-recognition"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-8-small.svg"><img width="100%" src="assets/selected/project-8.svg" alt="ESP32 Gesture Recognition · TinyML — Collect motion samples for an Edge Impulse model · MPU6050"></picture></a>
+<a href="https://github.com/gabriel91c/face-tracking-robot"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-9-small.svg"><img width="100%" src="assets/selected/project-9.svg" alt="Face Tracking Robot — Aim a two-axis camera mount using face coordinates · Python · Arduino"></picture></a>
+<a href="https://github.com/gabriel91c/arduino-radar"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-10-small.svg"><img width="100%" src="assets/selected/project-10.svg" alt="Arduino Radar — Map obstacles with a rotating ultrasonic sensor · Processing"></picture></a>
+<a href="https://github.com/gabriel91c/esp32-smart-home-security"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-11-small.svg"><img width="100%" src="assets/selected/project-11.svg" alt="ESP32 Smart Home Security — Send motion alerts and arm an alarm remotely · Blynk"></picture></a>
+<a href="https://github.com/gabriel91c/bluetooth-vision-traffic-light"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-12-small.svg"><img width="100%" src="assets/selected/project-12.svg" alt="Bluetooth Vision Traffic Light — Switch a miniature traffic light on face detection · Bluetooth"></picture></a>
+<a href="https://github.com/gabriel91c/avr-register-programming"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-13-small.svg"><img width="100%" src="assets/selected/project-13.svg" alt="AVR Register Programming — Control ATmega328P pins through hardware registers · C++"></picture></a>
+<a href="https://github.com/gabriel91c/custom-arduino-pcb"><picture><source media="(max-width: 767px)" srcset="assets/selected/project-14-small.svg"><img width="100%" src="assets/selected/project-14.svg" alt="Custom Arduino PCB — Explore the schematic and board layout · USB–UART"></picture></a>
 
 <a name="stack"></a>
 
