@@ -15,7 +15,7 @@
 
 <img src="blue/hello.svg" width="208" alt="Hi, I’m Gabriel.">
 
-<p>I study artificial intelligence and focus on AI agent engineering. I built a <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">shopping assistant</a> that turns voice and text requests into product searches. Its FastAPI backend queries PostgreSQL and filters results by category and price. I’m interested in how agents choose a tool and check whether the results match the user’s budget.</p>
+<p>I’m <strong>Gabriel Chirinciuc</strong>, an artificial intelligence student focused on AI agent engineering, computer vision and robotics. I built a <a href="https://github.com/gabriel91c/Real-Time-AI-Assistant-Product-Recommender">shopping assistant</a> that turns voice and text requests into product searches. Its FastAPI backend queries PostgreSQL and filters results by category and price. I’m interested in how agents choose a tool and check whether the results match the user’s budget.</p>
 
 <p>My background is in database administration. In my <a href="https://github.com/gabriel91c/Railway-connected-to-database">railway application</a>, I used SQL joins and filters to display related MySQL records in a C# desktop interface. I have extensive experience with PostgreSQL, MySQL and SQLite, and I’ve also worked with Redis, Apache Cassandra and Elasticsearch.</p>
 
